@@ -170,4 +170,4 @@ Job-Finder/
 
 ---
 
-Built by **Sree Nithin M** | Fulshear, Texas | F1-OPT | 4+ years Salesforce experience
+Built by **Nithin M**
